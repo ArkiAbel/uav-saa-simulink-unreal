@@ -1,0 +1,30 @@
+
+# MATLAB / Simulink generated files
+*.slxc
+*.asv
+*.autosave
+slprj/
+codegen/
+sccprj/
+
+# Unreal Engine generated files
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Log files
+*.log
+
+# Windows and macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Credentials and private configuration
+.env
+.env.*
+*.ovpn
+*.pem
+*.key
+*token*.json
+*credentials*.json
