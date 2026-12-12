@@ -1,5 +1,7 @@
 # UAV Sense and Avoid – Simulink & Unreal Engine
 
+Scroll down for a summary in Hungarian
+
 A UAV collision avoidance simulation framework integrating MATLAB/Simulink, Unreal Engine 5 and Cesium ion.
 
 Developed as part of my BSc thesis at the Faculty of Information Technology and Bionics, Pázmány Péter Catholic University (PPKE ITK), Hungary, 2026.
@@ -79,3 +81,36 @@ Further validation of the state estimation and collision avoidance decisions is 
 This project builds upon previous UAV Sense and Avoid research conducted at PPKE ITK.
 
 Special thanks to Dr. Tamás Zsedrovits for his supervision and technical guidance, and to András Attila Sulyok for his previous work on the containerized simulation environment.
+
+
+---
+
+## Magyar nyelvű összefoglaló
+
+### A projektről
+
+A projekt a Pázmány Péter Katolikus Egyetem Információs Technológiai és Bionikai Karán (PPKE ITK) készült 2026-os BSc-szakdolgozatomhoz tartozik.
+
+**A szakdolgozat címe:** Repülőgép-ütközéselkerülési szimuláció fejlesztése Simulink és Unreal Engine integrációjával
+
+**Készítette:** Árki Ábel  
+**Témavezető:** Dr. Zsedrovits Tamás
+
+A fejlesztés célja egy korábbi, FlightGear-alapú, vizuális ütközéselkerülési (Sense and Avoid – SAA) szimulációs környezet modernizálása volt. A megvalósított rendszer a MATLAB/Simulink és az Unreal Engine 5 társszimulációjára épül, a Cesium ion integrációjával pedig valós földrajzi környezetben is lehetővé teszi a repülési forgatókönyvek vizsgálatát.
+
+### A fejlesztés főbb eredményei
+
+- A korábbi FlightGear-alapú vizualizáció leváltása Unreal Engine 5-re.
+- A meglévő becslési és ütközéselkerülési algoritmusok integrációja.
+- A koordináta-rendszerek és az adatáramlás összehangolása.
+- Geometriai leképezésen alapuló helyettesítő kameramodell (`camera_dummy`) fejlesztése, mérési zaj és képpontkvantálás figyelembevételével.
+- Repülési forgatókönyvek, becslési eredmények és kitérőmanőverek vizualizációja.
+- Lokális és távoli, GPU-gyorsított Docker-környezetben történő futtatás tesztelése.
+
+### A projekt jelenlegi állapota
+
+Az elkészült rendszer alkalmas a meglévő ütközéselkerülési lánc működésének demonstrálására és további vizsgálatára. A tényleges képfeldolgozás helyett jelenleg egy helyettesítő kameramodell biztosítja a becsléshez szükséges mérési adatokat.
+
+A képfeldolgozó algoritmus integrációja, a kitérési döntések megbízhatóságának további vizsgálata, a valós idejű működés elérése és a hardver-in-the-loop (HIL) tesztelés a projekt jövőbeli fejlesztési irányai.
+
+A repository célja a szakdolgozat során kialakított szimulációs környezet dokumentálása, reprodukálhatóságának elősegítése és a későbbi kutatási, fejlesztési munkák támogatása.
