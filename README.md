@@ -82,6 +82,20 @@ This project builds upon previous UAV Sense and Avoid research conducted at PPKE
 
 Special thanks to Dr. Tamás Zsedrovits for his supervision and technical guidance, and to András Attila Sulyok for his previous work on the containerized simulation environment.
 
+## Simulation screenshots
+
+### Final Simulink architecture
+
+![Simulink architecture](screenshots/final_block_all.png)
+
+### Local simulation
+
+![Local simulation](screenshots/screen_local.png)
+
+### Remote Docker execution
+
+![Remote execution](screenshots/screen_docker_run.png)
+
 
 ---
 
